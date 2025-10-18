@@ -1,8 +1,10 @@
+import NavBar from "../components/NavBar"
+
 function About() {
     return (
         <>
             <header>
-                {/* Save Space for NavBar */}
+                <NavBar/>
             </header>
             <main>
                 <h1>
